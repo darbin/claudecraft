@@ -1,0 +1,50 @@
+{
+  "skill_name": "rem-review-code",
+  "generated": "baseline (routing-grounded from description triggers; refine via /rem-skill evaluate)",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "review code",
+      "expected_behavior": "rem-review-code engages and handles this request (routes here, not to a sibling skill).",
+      "must_include": [
+
+      ],
+      "files": [
+
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "review this diff",
+      "expected_behavior": "rem-review-code engages and handles this request (routes here, not to a sibling skill).",
+      "must_include": [
+
+      ],
+      "files": [
+
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "review the implementation",
+      "expected_behavior": "rem-review-code engages and handles this request (routes here, not to a sibling skill).",
+      "must_include": [
+
+      ],
+      "files": [
+
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "audit",
+      "expected_behavior": "rem-review-code does NOT fire here; this belongs to rem-audit, which should handle it.",
+      "must_not_include": [
+
+      ],
+      "files": [
+
+      ]
+    }
+  ]
+}

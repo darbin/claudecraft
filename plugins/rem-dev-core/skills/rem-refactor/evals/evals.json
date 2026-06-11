@@ -1,0 +1,39 @@
+{
+  "skill_name": "rem-refactor",
+  "generated": "baseline (routing-grounded from description triggers; refine via /rem-skill evaluate)",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "refactor",
+      "expected_behavior": "rem-refactor engages and handles this request (routes here, not to a sibling skill).",
+      "must_include": [
+
+      ],
+      "files": [
+
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "clean up",
+      "expected_behavior": "rem-refactor engages and handles this request (routes here, not to a sibling skill).",
+      "must_include": [
+
+      ],
+      "files": [
+
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "extract",
+      "expected_behavior": "rem-refactor engages and handles this request (routes here, not to a sibling skill).",
+      "must_include": [
+
+      ],
+      "files": [
+
+      ]
+    }
+  ]
+}

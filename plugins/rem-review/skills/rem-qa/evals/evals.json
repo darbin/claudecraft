@@ -1,0 +1,50 @@
+{
+  "skill_name": "rem-qa",
+  "generated": "baseline (routing-grounded from description triggers; refine via /rem-skill evaluate)",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "QA this",
+      "expected_behavior": "rem-qa engages and handles this request (routes here, not to a sibling skill).",
+      "must_include": [
+
+      ],
+      "files": [
+
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "QA the site",
+      "expected_behavior": "rem-qa engages and handles this request (routes here, not to a sibling skill).",
+      "must_include": [
+
+      ],
+      "files": [
+
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "test the site",
+      "expected_behavior": "rem-qa engages and handles this request (routes here, not to a sibling skill).",
+      "must_include": [
+
+      ],
+      "files": [
+
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Review UI",
+      "expected_behavior": "rem-qa does NOT fire here; this belongs to rem-review-ux, which should handle it.",
+      "must_not_include": [
+
+      ],
+      "files": [
+
+      ]
+    }
+  ]
+}

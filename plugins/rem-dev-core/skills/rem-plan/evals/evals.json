@@ -1,0 +1,50 @@
+{
+  "skill_name": "rem-plan",
+  "generated": "baseline (routing-grounded from description triggers; refine via /rem-skill evaluate)",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "plan",
+      "expected_behavior": "rem-plan engages and handles this request (routes here, not to a sibling skill).",
+      "must_include": [
+
+      ],
+      "files": [
+
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "implementation plan",
+      "expected_behavior": "rem-plan engages and handles this request (routes here, not to a sibling skill).",
+      "must_include": [
+
+      ],
+      "files": [
+
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "write a plan",
+      "expected_behavior": "rem-plan engages and handles this request (routes here, not to a sibling skill).",
+      "must_include": [
+
+      ],
+      "files": [
+
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "review this plan",
+      "expected_behavior": "rem-plan does NOT fire here; this belongs to rem-review-plan, which should handle it.",
+      "must_not_include": [
+
+      ],
+      "files": [
+
+      ]
+    }
+  ]
+}

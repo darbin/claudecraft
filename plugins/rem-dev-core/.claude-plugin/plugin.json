@@ -1,0 +1,10 @@
+{
+  "name": "rem-dev-core",
+  "description": "Verification-first development pipeline: plan, review-plan, execute (TDD + worktree isolation), verify, test, refactor, root-cause, finish-branch.",
+  "version": "0.1.0",
+  "author": { "name": "Rem Darbinyan", "url": "https://github.com/darbin" },
+  "homepage": "https://github.com/darbin/claudecraft",
+  "repository": "https://github.com/darbin/claudecraft",
+  "license": "MIT",
+  "keywords": ["claude-code", "claude-code-plugin", "claude-code-skills", "tdd", "planning", "refactoring", "verification", "developer-tools"]
+}

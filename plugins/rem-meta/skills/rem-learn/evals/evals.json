@@ -1,0 +1,50 @@
+{
+  "skill_name": "rem-learn",
+  "generated": "baseline (routing-grounded from description triggers; refine via /rem-skill evaluate)",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "learn from this",
+      "expected_behavior": "rem-learn engages and handles this request (routes here, not to a sibling skill).",
+      "must_include": [
+
+      ],
+      "files": [
+
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "remember this",
+      "expected_behavior": "rem-learn engages and handles this request (routes here, not to a sibling skill).",
+      "must_include": [
+
+      ],
+      "files": [
+
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "update learnings",
+      "expected_behavior": "rem-learn engages and handles this request (routes here, not to a sibling skill).",
+      "must_include": [
+
+      ],
+      "files": [
+
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Use for handoff",
+      "expected_behavior": "rem-learn does NOT fire here; this belongs to rem-handoff, which should handle it.",
+      "must_not_include": [
+
+      ],
+      "files": [
+
+      ]
+    }
+  ]
+}

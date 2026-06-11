@@ -1,0 +1,50 @@
+{
+  "skill_name": "rem-audit",
+  "generated": "baseline (routing-grounded from description triggers; refine via /rem-skill evaluate)",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "audit",
+      "expected_behavior": "rem-audit engages and handles this request (routes here, not to a sibling skill).",
+      "must_include": [
+
+      ],
+      "files": [
+
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "repo audit",
+      "expected_behavior": "rem-audit engages and handles this request (routes here, not to a sibling skill).",
+      "must_include": [
+
+      ],
+      "files": [
+
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "full codebase audit",
+      "expected_behavior": "rem-audit engages and handles this request (routes here, not to a sibling skill).",
+      "must_include": [
+
+      ],
+      "files": [
+
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "review code",
+      "expected_behavior": "rem-audit does NOT fire here; this belongs to rem-review-code, which should handle it.",
+      "must_not_include": [
+
+      ],
+      "files": [
+
+      ]
+    }
+  ]
+}

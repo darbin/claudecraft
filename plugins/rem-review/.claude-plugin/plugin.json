@@ -1,0 +1,10 @@
+{
+  "name": "rem-review",
+  "description": "Independent fan-out review: repo-wide audit, file/diff code review, UX/accessibility review, and live-browser QA.",
+  "version": "0.1.0",
+  "author": { "name": "Rem Darbinyan", "url": "https://github.com/darbin" },
+  "homepage": "https://github.com/darbin/claudecraft",
+  "repository": "https://github.com/darbin/claudecraft",
+  "license": "MIT",
+  "keywords": ["claude-code", "claude-code-plugin", "claude-code-skills", "code-review", "security-audit", "accessibility", "qa", "developer-tools"]
+}

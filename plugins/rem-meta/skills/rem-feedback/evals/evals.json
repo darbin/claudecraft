@@ -1,0 +1,50 @@
+{
+  "skill_name": "rem-feedback",
+  "generated": "baseline (routing-grounded from description triggers; refine via /rem-skill evaluate)",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "flag a skill mistake",
+      "expected_behavior": "rem-feedback engages and handles this request (routes here, not to a sibling skill).",
+      "must_include": [
+
+      ],
+      "files": [
+
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "this skill got it wrong",
+      "expected_behavior": "rem-feedback engages and handles this request (routes here, not to a sibling skill).",
+      "must_include": [
+
+      ],
+      "files": [
+
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "the skill should have X",
+      "expected_behavior": "rem-feedback engages and handles this request (routes here, not to a sibling skill).",
+      "must_include": [
+
+      ],
+      "files": [
+
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "learn from this",
+      "expected_behavior": "rem-feedback does NOT fire here; this belongs to rem-learn, which should handle it.",
+      "must_not_include": [
+
+      ],
+      "files": [
+
+      ]
+    }
+  ]
+}

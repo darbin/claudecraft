@@ -1,0 +1,10 @@
+{
+  "name": "rem-meta",
+  "description": "Skill-system and workflow meta layer: build/evaluate/diagnose skills, feedback + lessons, session handoff, multi-agent council, loops, solve wizard.",
+  "version": "0.1.0",
+  "author": { "name": "Rem Darbinyan", "url": "https://github.com/darbin" },
+  "homepage": "https://github.com/darbin/claudecraft",
+  "repository": "https://github.com/darbin/claudecraft",
+  "license": "MIT",
+  "keywords": ["claude-code", "claude-code-plugin", "claude-code-skills", "skill-development", "ai-agents", "workflow", "developer-tools"]
+}

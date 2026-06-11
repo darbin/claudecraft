@@ -1,0 +1,10 @@
+{
+  "name": "claudecraft",
+  "description": "Claude Code skills and plugins for verification-first development, independent code review, and skill engineering. Each skill encodes hard-won engineering discipline - decision frameworks, failure modes, and anti-patterns.",
+  "owner": { "name": "Rem Darbinyan", "url": "https://github.com/darbin" },
+  "plugins": [
+    { "name": "rem-dev-core", "source": "./plugins/rem-dev-core", "version": "0.1.0", "description": "Verification-first development pipeline (plan, review-plan, execute, verify, test, refactor, root-cause, branch)." },
+    { "name": "rem-review", "source": "./plugins/rem-review", "version": "0.1.0", "description": "Independent fan-out review (repo audit, code review, UX/a11y review, browser QA)." },
+    { "name": "rem-meta", "source": "./plugins/rem-meta", "version": "0.1.0", "description": "Skill engineering and workflow meta layer (build/evaluate skills, feedback, lessons, handoff, council, loop, solve)." }
+  ]
+}

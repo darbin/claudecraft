@@ -1,0 +1,17 @@
+{
+  "skill_name": "rem-root-cause",
+  "generated": "baseline (routing-grounded from description triggers; refine via /rem-skill evaluate)",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "root-cause",
+      "expected_behavior": "rem-root-cause engages for its core intent.",
+      "must_include": [
+
+      ],
+      "files": [
+
+      ]
+    }
+  ]
+}
